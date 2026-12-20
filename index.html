@@ -741,7 +741,7 @@ body { line-height: 1.7; }
           </div>
         </div>
 
-        <button class="primary" type="submit">Submit RSVP · 送出回覆</button>
+        <button class="primary" type="submit"> Continue to WhatsApp · 下一步：WhatsApp 傳送</button>
       </form>
 
       <div id="status" class="status" aria-live="polite"></div>
@@ -800,7 +800,8 @@ body { line-height: 1.7; }
       latestMessage = lines.join("\n");
 
       statusEl.classList.remove("error");
-      statusEl.textContent = "Ready to send.\n請按下方按鈕傳送予 Eva。";
+      statusEl.textContent = "Your RSVP has not been sent yet.\n" +
+  "回覆尚未送出，請按下方 WhatsApp 按鈕，並在 WhatsApp 內按傳送。";
       whatsappBtn.hidden = false;
     });
 
